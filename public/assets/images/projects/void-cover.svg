@@ -1,0 +1,17 @@
+<svg width="1400" height="1000" viewBox="0 0 1400 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3EE98A" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0A0C0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="1000" fill="#0B0E0C"/>
+  <rect x="24" y="24" width="1352" height="952" rx="24" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="2"/>
+  
+      <path d="M220 750 C 420 200, 980 200, 1180 750" fill="none" stroke="#3EE98A" stroke-opacity="0.5" stroke-width="3"/>
+      <path d="M220 250 C 420 800, 980 800, 1180 250" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5"/>
+      <text x="700" y="545" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="180" font-weight="800" letter-spacing="14">VOID</text>
+    
+  <text x="72" y="920" fill="#8A948E" font-family="Inter, sans-serif" font-size="22" letter-spacing="4">EXPERIMENTAL TYPE / 07</text>
+  <text x="1328" y="920" text-anchor="end" fill="#3EE98A" font-family="Inter, sans-serif" font-size="22" letter-spacing="3">DUMMY PLACEHOLDER</text>
+</svg>

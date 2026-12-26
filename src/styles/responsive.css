@@ -1,0 +1,23 @@
+@media (max-width: 1199px) {
+  .container {
+    padding: 0 24px;
+  }
+  .section-pad {
+    padding: 96px 0;
+  }
+}
+
+@media (max-width: 1023px) {
+  .section-pad {
+    padding: 80px 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: 0 18px;
+  }
+  .section-pad {
+    padding: 64px 0;
+  }
+}

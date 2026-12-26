@@ -1,0 +1,84 @@
+.metrics-section {
+  background: var(--bg-primary);
+}
+
+.metrics-header {
+  max-width: 720px;
+  margin: 0 auto 64px;
+  text-align: center;
+}
+
+.metrics-sub {
+  margin-top: 18px;
+  max-width: 540px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.metrics-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: rgba(14, 18, 16, 0.45);
+}
+
+.metrics-grid-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    320px circle at var(--mx, -500px) var(--my, -500px),
+    rgba(62, 233, 138, 0.16),
+    transparent 65%
+  );
+  transition: opacity 0.25s ease;
+}
+
+.metric-cell {
+  position: relative;
+  padding: 54px 42px;
+  border-right: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  z-index: 1;
+}
+
+.metric-cell:nth-child(even) {
+  border-right: none;
+}
+
+.metric-cell:nth-last-child(-n + 2) {
+  border-bottom: none;
+}
+
+.metric-value {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 4vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+}
+
+.metric-label {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 767px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+  .metric-cell {
+    border-right: none;
+    padding: 36px 24px;
+  }
+  .metric-cell:nth-last-child(-n + 2) {
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .metric-cell:last-child {
+    border-bottom: none;
+  }
+}

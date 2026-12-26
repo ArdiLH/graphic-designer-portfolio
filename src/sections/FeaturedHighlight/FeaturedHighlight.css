@@ -1,0 +1,110 @@
+.featured-highlight-section {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 540px;
+}
+
+.featured-bg-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-display);
+  font-size: clamp(4.5rem, 13vw, 11rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.92);
+  pointer-events: none;
+  user-select: none;
+}
+
+.featured-bg-text .text-outline {
+  color: rgba(255, 255, 255, 0.14);
+}
+
+.featured-card-wrap {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.featured-tilt-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 32px;
+  border-radius: var(--radius-md);
+  background: rgba(12, 16, 14, 0.92);
+  border: 1.5px solid rgba(62, 233, 138, 0.65);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.75), 0 0 60px rgba(62, 233, 138, 0.18);
+  transform: perspective(900px) rotateY(-8deg) rotateX(4deg);
+  transition: transform 0.55s var(--ease-expo), box-shadow 0.55s var(--ease-expo);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.featured-tilt-card:hover {
+  transform: perspective(900px) rotateY(0deg) rotateX(0deg) translateY(-6px);
+  box-shadow: 0 36px 100px rgba(0, 0, 0, 0.8), 0 0 80px rgba(62, 233, 138, 0.28);
+}
+
+.featured-card-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.featured-year {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.featured-label {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--accent-emerald);
+}
+
+.featured-title {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.featured-cat {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.featured-ring {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-emerald);
+  box-shadow: 0 0 24px rgba(62, 233, 138, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--accent-emerald);
+}
+
+.featured-caption {
+  max-width: 440px;
+  text-align: center;
+}

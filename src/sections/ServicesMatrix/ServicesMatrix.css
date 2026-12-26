@@ -1,0 +1,133 @@
+.services-section {
+  background: var(--bg-primary);
+}
+
+.services-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 48px;
+}
+
+.services-sub {
+  margin-top: 14px;
+}
+
+.services-tabs {
+  margin-top: 28px;
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+}
+
+.service-tab-pill {
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.service-tab-pill.is-active {
+  background: #ffffff;
+  color: #0a0c0b;
+  font-weight: 600;
+}
+
+.services-matrix-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.service-col-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 26px 22px;
+  transition: border-color 0.35s ease, transform 0.35s var(--ease-expo), box-shadow 0.35s ease;
+}
+
+.service-col-card:hover,
+.service-col-card.is-highlighted {
+  border-color: rgba(62, 233, 138, 0.45);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 0 32px rgba(62, 233, 138, 0.05);
+}
+
+.service-col-card:hover {
+  transform: translateY(-4px);
+}
+
+.service-col-top {
+  text-align: center;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.service-col-scope {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.service-col-name {
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 600;
+}
+
+.service-col-cta {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.service-col-rows {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.service-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.service-row-label {
+  color: var(--text-muted);
+}
+
+.service-row-val {
+  color: var(--text-primary);
+  font-weight: 500;
+  text-align: right;
+}
+
+.services-more-wrap {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 1100px) {
+  .services-matrix-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .services-matrix-grid {
+    grid-template-columns: 1fr;
+  }
+}

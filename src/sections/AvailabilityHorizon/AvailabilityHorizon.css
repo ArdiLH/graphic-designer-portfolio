@@ -1,0 +1,90 @@
+.horizon-section {
+  position: relative;
+  padding: 130px 0 110px;
+  overflow: hidden;
+  background: var(--bg-primary);
+}
+
+.horizon-arc {
+  position: absolute;
+  left: 50%;
+  bottom: -480px;
+  width: 1500px;
+  height: 760px;
+  margin-left: -750px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 0%, #0d1411 0%, #080a09 65%);
+  border-top: 2px solid rgba(62, 233, 138, 0.55);
+  box-shadow: 0 -24px 90px rgba(62, 233, 138, 0.22);
+  pointer-events: none;
+}
+
+.horizon-meteors {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.meteor {
+  position: absolute;
+  width: 90px;
+  height: 1.5px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.9), transparent);
+  opacity: 0;
+  animation: meteorFall 6s linear infinite;
+}
+
+.meteor.m1 {
+  top: 18%;
+  left: 15%;
+  animation-delay: 0.5s;
+}
+
+.meteor.m2 {
+  top: 24%;
+  right: 12%;
+  animation-delay: 3.2s;
+}
+
+.horizon-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+}
+
+.horizon-title {
+  max-width: 780px;
+}
+
+.horizon-clock-wrap {
+  margin-top: 8px;
+}
+
+.horizon-clock-label {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.horizon-clock {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 5vw, 4.2rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+}
+
+.horizon-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
+}
