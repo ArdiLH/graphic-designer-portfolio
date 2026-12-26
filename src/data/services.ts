@@ -382,7 +382,7 @@ export const JOURNAL_EXPERIMENTS = [
     title: 'Social Media Carousel & Storytelling Visual',
     excerpt:
       'Menyusun alur informasi multi-slide yang ringkas, mudah dibaca di layar mobile, dan menjaga identitas brand.',
-    image: '/assets/portfolio-slides/3.svg',
+    image: `${import.meta.env.BASE_URL}assets/portfolio-slides/3.svg`,
     tag: 'Social Media',
   },
   {
@@ -390,7 +390,7 @@ export const JOURNAL_EXPERIMENTS = [
     title: 'Packaging Design & Dieline Siap Produksi',
     excerpt:
       'Menyeimbangkan estetika kemasan modern dengan keterbacaan informasi produk serta kesiapan file cetak.',
-    image: '/assets/portfolio-slides/11.svg',
+    image: `${import.meta.env.BASE_URL}assets/portfolio-slides/11.svg`,
     tag: 'Packaging',
   },
   {
@@ -398,7 +398,7 @@ export const JOURNAL_EXPERIMENTS = [
     title: 'Eksplorasi Ilustrasi Vektor & Sport Visual',
     excerpt:
       'Mengolah detail garis vektor dan pencahayaan dinamis untuk kebutuhan poster olahraga hingga aset karakter.',
-    image: '/assets/portfolio-slides/9.svg',
+    image: `${import.meta.env.BASE_URL}assets/portfolio-slides/9.svg`,
     tag: 'Sport & Vector',
   },
   {
@@ -406,7 +406,7 @@ export const JOURNAL_EXPERIMENTS = [
     title: 'Streetwear T-Shirt Graphic & Tipografi Urban',
     excerpt:
       'Menggabungkan ilustrasi bold dan tipografi ekspresif yang dirancang khusus untuk media apparel.',
-    image: '/assets/portfolio-slides/12.svg',
+    image: `${import.meta.env.BASE_URL}assets/portfolio-slides/12.svg`,
     tag: 'Streetwear',
   },
 ];
