@@ -1,0 +1,19 @@
+<svg width="1400" height="1000" viewBox="0 0 1400 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3EE98A" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0A0C0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="1000" fill="#0B0E0C"/>
+  <rect x="24" y="24" width="1352" height="952" rx="24" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="2"/>
+  
+      <polygon points="700,200 980,350 980,680 700,830 420,680 420,350" fill="#121714" stroke="#3EE98A" stroke-opacity="0.4" stroke-width="1.5"/>
+      <polyline points="420,350 700,500 980,350" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+      <line x1="700" y1="500" x2="700" y2="830" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+      <circle cx="700" cy="500" r="90" fill="url(#glow)" opacity="0.6"/>
+      <text x="700" y="516" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="52" font-weight="700" letter-spacing="10">FORM</text>
+    
+  <text x="72" y="920" fill="#8A948E" font-family="Inter, sans-serif" font-size="22" letter-spacing="4">PACKAGING DESIGN / 03</text>
+  <text x="1328" y="920" text-anchor="end" fill="#3EE98A" font-family="Inter, sans-serif" font-size="22" letter-spacing="3">DUMMY PLACEHOLDER</text>
+</svg>

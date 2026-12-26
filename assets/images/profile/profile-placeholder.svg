@@ -1,0 +1,13 @@
+<svg width="1000" height="1250" viewBox="0 0 1000 1250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="pglow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#3EE98A" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0A0C0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="1250" fill="#0D110F"/>
+  <rect width="1000" height="1250" fill="url(#pglow)"/>
+  <circle cx="500" cy="430" r="150" fill="#151B18" stroke="#3EE98A" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M230 1090C230 880 350 750 500 750C650 750 770 880 770 1090" fill="#151B18" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+  <text x="500" y="1175" text-anchor="middle" fill="#8A948E" font-family="Inter, sans-serif" font-size="24" letter-spacing="4">PORTRAIT PLACEHOLDER (4:5)</text>
+</svg>
